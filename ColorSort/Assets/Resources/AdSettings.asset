@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 679f37088599ec94f822ec2064c914bd, type: 3}
+  m_Name: AdSettings
+  m_EditorClassIdentifier: Assembly-CSharp::ColorSortMaster.Ads.AdSettings
+  enableAds: 1
+  useTestAdUnits: 1
+  androidBannerUnitId: ca-app-pub-0000000000000000/0000000000
+  androidInterstitialUnitId: ca-app-pub-0000000000000000/0000000000
+  androidRewardedUnitId: ca-app-pub-0000000000000000/0000000000
+  androidAppOpenUnitId: ca-app-pub-0000000000000000/0000000000
+  iosBannerUnitId: ca-app-pub-0000000000000000/0000000000
+  iosInterstitialUnitId: ca-app-pub-0000000000000000/0000000000
+  iosRewardedUnitId: ca-app-pub-0000000000000000/0000000000
+  iosAppOpenUnitId: ca-app-pub-0000000000000000/0000000000
+  bannerOnHome: 1
+  bannerOnLevelSelect: 1
+  enableInterstitialAds: 1
+  enableRewardedAds: 1
+  enableAppOpenAds: 0
+  interstitialLevelInterval: 3
+  interstitialCooldownSeconds: 75
+  maxInterstitialsPerSession: 5
+  fullScreenCooldownSeconds: 18
+  appOpenCooldownSeconds: 240
+  childDirectedTreatment: 0
+  underAgeOfConsent: 0
+  maxAdContentRating: 2
+  testDeviceIds: []
+  verboseLogging: 1
+  enableAdInspectorInDebug: 1

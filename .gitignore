@@ -1,0 +1,37 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# IDE / generated solution files
+ColorSort/.vs/
+ColorSort/.vscode/
+ColorSort/*.csproj
+ColorSort/*.sln
+ColorSort/*.slnx
+ColorSort/*.user
+ColorSort/*.userprefs
+
+# Unity generated folders
+ColorSort/[Ll]ibrary/
+ColorSort/[Tt]emp/
+ColorSort/[Oo]bj/
+ColorSort/[Bb]uild/
+ColorSort/[Bb]uilds/
+ColorSort/[Ll]ogs/
+ColorSort/[Uu]ser[Ss]ettings/
+ColorSort/MemoryCaptures/
+ColorSort/Recordings/
+
+# Unity generated files
+ColorSort/*.pidb
+ColorSort/*.booproj
+ColorSort/*.svd
+ColorSort/*.pdb
+ColorSort/*.mdb
+ColorSort/*.opendb
+ColorSort/*.VC.db
+ColorSort/*.pidb.meta
+ColorSort/*.pdb.meta
+ColorSort/*.mdb.meta
+ColorSort/sysinfo.txt

@@ -1,0 +1,12 @@
+# Color Sort Master — app-ads.txt
+#
+# 1. Replace pub-0000000000000000 with your 16-digit AdMob publisher ID.
+#    You can find it in any AdMob app ID: ca-app-pub-<PUBLISHER_ID>~<APP_ID>
+# 2. Host this file at:  https://YOUR-DOMAIN.com/app-ads.txt
+# 3. Put the same domain in the Play Store "Developer website" field.
+# 4. In AdMob: Apps > app-ads.txt > Check for updates. Crawling can take 24-48 hours.
+# 5. Keep the file at the domain root, plain text, no redirects.
+#
+# Only the record line below is required. Delete the comments if you prefer.
+
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
